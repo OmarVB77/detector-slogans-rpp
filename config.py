@@ -11,7 +11,7 @@ FFMPEG_PORTABLE = RAIZ / "herramientas" / "ffmpeg.exe"
 # Grabación
 URL_STREAM = "https://mdstrm.com/audio/5fab3416b5f9ef165cfab6e9/icecast.audio"
 HORAS_GRABACION = 16
-MINUTOS_POR_ARCHIVO = 15
+MINUTOS_POR_ARCHIVO = 60
 HORAS_PRUEBA = 0.05            # 3 minutos
 MINUTOS_POR_ARCHIVO_PRUEBA = 1
 
