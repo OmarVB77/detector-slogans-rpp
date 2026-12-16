@@ -1,0 +1,13 @@
+# Audios y datos pesados
+data/
+
+# Módulo de evidencia (uso interno del grupo)
+evidencia/
+
+# Ejecutables portables
+herramientas/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
