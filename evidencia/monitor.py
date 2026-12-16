@@ -14,7 +14,7 @@ import config
 PRUEBA = "--prueba" in sys.argv
 CARPETA_BASE = config.DIR_AUDIO_PRUEBA if PRUEBA else config.DIR_AUDIO
 SEG_REGISTRO = 10 if PRUEBA else 60
-SEG_AVISO = 60 if PRUEBA else 2 * 3600
+SEG_AVISO = 60 if PRUEBA else 4 * 3600
 PAUSA = 2                      # segundos entre revisiones
 REVISIONES_SIN_RESPUESTA = 60  # 2 minutos sin noticias del grabador
 ACTIVOS = ("grabando", "reconectando")
