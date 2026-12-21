@@ -1,5 +1,13 @@
-# Audios y datos pesados
+# Audios y datos pesados (están en Drive)
 data/
+*.wav
+resultados/segmentos_etiquetados/
+resultados/revision/
+resultados/barrido/
+
+# Archivos de ejecución
+*.log
+resultados/tiempo_real_*.csv
 
 # Ejecutables portables
 herramientas/
@@ -8,3 +16,6 @@ herramientas/
 __pycache__/
 *.pyc
 .venv/
+
+# Office
+~$*
