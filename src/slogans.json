@@ -1,0 +1,16 @@
+[
+ {"id": "INCA_KOLA",   "marca": "Inca Kola",  "slogan": "Inca Kola, el sabor que nos une", "patron": "(inca|ica|inka) ?(cola|kola) el sabor que nos une"},
+ {"id": "CAJA_ICA",    "marca": "Caja Ica",   "slogan": "Esta Navidad, tu negocio gana de cajón", "patron": "tu negocio (gana|crece) (de cajon|asi)"},
+ {"id": "CARITAS",     "marca": "Cáritas del Perú / RPP", "slogan": "El Perú unido en la emergencia", "patron": "peru unido en la emergencia"},
+ {"id": "RPP_CONFIANZA","marca": "RPP",       "slogan": "RPP, confianza y credibilidad por todos los medios", "patron": "credibilidad por todos los medios"},
+ {"id": "RPP_897",     "marca": "RPP",        "slogan": "Yo escucho RPP en los 89.7 FM", "patron": "escucho (el )?rpp en los 89 7"},
+ {"id": "ASBANC_1820", "marca": "ASBANC 1820","slogan": "Bloquea al toque, llama al 1820", "patron": "(bloquea al toque|llama al 1820)"},
+ {"id": "SCOTIABANK",  "marca": "Scotiabank", "slogan": "Scotiabank, tienes más de lo que crees", "patron": "tienes mas de lo que crees"},
+ {"id": "UPN",         "marca": "UPN",        "slogan": "UPN, enciende tu potencial hoy", "patron": "enciende tu potencial"},
+ {"id": "PLUSPETROL",  "marca": "Pluspetrol", "slogan": "La energía que impulsa el desarrollo sostenible del Perú", "patron": "impulsa el desarrollo sostenible"},
+ {"id": "VERISURE",    "marca": "Verisure",   "slogan": "Tu tranquilidad en manos expertas", "patron": "tu tranquilidad en manos"},
+ {"id": "BCP",         "marca": "BCP",        "slogan": "Con tus tarjetas BCP", "patron": "tus tarjetas bcp"},
+ {"id": "DEIFUS",      "marca": "Deifus",     "slogan": "Deifus, el cuero que va contigo", "patron": "el cuero que va contigo"},
+ {"id": "RPP_ALERTA",  "marca": "RPP",        "slogan": "Siempre alerta con RPP", "patron": "siempre alerta con rpp"},
+ {"id": "RPP_TITULARES","marca": "RPP",       "slogan": "Los titulares de RPP", "patron": "los titulares de rpp"}
+]
