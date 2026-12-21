@@ -1,0 +1,15 @@
+﻿k,muestras,texto,clase
+0.1,2205,Ica,INCA_KOLA
+0.5,11025,"Ica  cola,",INCA_KOLA
+1.0,22050,"Ica  cola,  el  sabor",INCA_KOLA
+2.0,44100,"Ica  cola,  el  sabor  que  nos  une.",INCA_KOLA
+3.0,66150,"Ica  cola,  el  sabor  que  nos  une.",INCA_KOLA
+4.0,88200,"Ica  cola,  el  sabor  que  nos  une.  Sonlas.",INCA_KOLA
+5.0,110250,"Ica  cola,  el  sabor  que  nos  une.  Sonlas.",INCA_KOLA
+0.1,2205,credibilidad,RPP_CONFIANZA
+0.5,11025,credibilidad,RPP_CONFIANZA
+1.0,22050,credibilidad  por,RPP_CONFIANZA
+2.0,44100,credibilidad  por  todos  los,RPP_CONFIANZA
+3.0,66150,credibilidad  por  todos  los  medios.,RPP_CONFIANZA
+4.0,88200,credibilidad  por  todos  los  medios.,RPP_CONFIANZA
+5.0,110250,credibilidad  por  todos  los  medios.,RPP_CONFIANZA

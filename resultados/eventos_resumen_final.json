@@ -1,0 +1,11 @@
+{
+ "horas_prueba": 3.9980555555555557,
+ "emisiones": 47.0,
+ "detectadas": 46.0,
+ "recall": 0.9787234042553191,
+ "detecciones": 49.0,
+ "aciertos": 46.0,
+ "precision": 0.9387755102040817,
+ "falsas_por_hora": 0.750364760647537,
+ "falsas_sobre_menciones_no_validadas": 0.0
+}

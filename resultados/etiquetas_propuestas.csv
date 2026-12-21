@@ -1,0 +1,223 @@
+﻿clase,archivo,ini,fin,texto,validado
+ASBANC_1820,rpp_2026-12-16_04-34-51,3368.82,3371.74,bloquea al toque | llama al 1820,0
+ASBANC_1820,rpp_2026-12-16_04-34-51,3394.08,3395.54,llama al 1820,0
+ASBANC_1820,rpp_2026-12-16_05-34-51,36.48,39.38,bloquea al toque | llama al 1820,0
+ASBANC_1820,rpp_2026-12-16_05-34-51,61.7,63.16,llama al 1820,0
+ASBANC_1820,rpp_2026-12-16_06-34-51,728.34,729.5,bloquea al toque,0
+ASBANC_1820,rpp_2026-12-16_08-34-51,741.54,744.42,bloquea al toque | llama al 1820,0
+ASBANC_1820,rpp_2026-12-16_08-34-51,766.74,768.2,llama al 1820,0
+ASBANC_1820,rpp_2026-12-16_09-34-51,957.84,960.72,bloquea al toque | llama al 1820,0
+ASBANC_1820,rpp_2026-12-16_09-34-51,983.04,984.5,llama al 1820,0
+ASBANC_1820,rpp_2026-12-16_10-34-50,1045.06,1047.94,bloquea al toque | llama al 1820,0
+ASBANC_1820,rpp_2026-12-16_10-34-50,1070.28,1071.72,llama al 1820,0
+ASBANC_1820,rpp_2026-12-16_11-34-50,940.66,943.56,bloquea al toque | llama al 1820,0
+ASBANC_1820,rpp_2026-12-16_11-34-50,965.88,967.32,llama al 1820,0
+ASBANC_1820,rpp_2026-12-16_12-34-50,713.74,716.62,bloquea al toque | llama al 1820,0
+ASBANC_1820,rpp_2026-12-16_12-34-50,738.96,740.4,llama al 1820,0
+BCP,rpp_2026-12-16_06-34-51,3521.27,3522.07,tus tarjetas bcp,0
+BCP,rpp_2026-12-16_06-34-51,3529.53,3530.37,tus tarjetas bcp,0
+BCP,rpp_2026-12-16_06-34-51,3534.91,3535.71,tus tarjetas bcp,0
+BCP,rpp_2026-12-16_11-34-50,879.1,879.9,tus tarjetas bcp,0
+BCP,rpp_2026-12-16_11-34-50,887.34,888.28,tus tarjetas bcp,0
+BCP,rpp_2026-12-16_11-34-50,892.74,893.56,tus tarjetas bcp,0
+BCP,rpp_2026-12-16_12-34-50,3568.86,3569.66,tus tarjetas bcp,0
+BCP,rpp_2026-12-16_12-34-50,3577.1,3577.98,tus tarjetas bcp,0
+BCP,rpp_2026-12-16_12-34-50,3582.5,3583.28,tus tarjetas bcp,0
+BCP,rpp_2026-12-16_13-34-50,2645.04,2645.88,tus tarjetas bcp,0
+BCP,rpp_2026-12-16_13-34-50,2653.28,2654.22,tus tarjetas bcp,0
+BCP,rpp_2026-12-16_13-34-50,2658.68,2659.54,tus tarjetas bcp,0
+BCP,rpp_2026-12-16_16-34-50,2144.92,2145.72,tus tarjetas bcp,0
+BCP,rpp_2026-12-16_16-34-50,2153.18,2154.02,tus tarjetas bcp,0
+BCP,rpp_2026-12-16_16-34-50,2158.56,2159.36,tus tarjetas bcp,0
+BCP,rpp_2026-12-16_17-34-50,855.96,856.82,tus tarjetas bcp,0
+CAJA_ICA,rpp_2026-12-16_04-34-51,2521.4,2522.74,tu negocio crece asi,0
+CAJA_ICA,rpp_2026-12-16_04-34-51,2556.46,2558.08,tu negocio gana de cajon,0
+CAJA_ICA,rpp_2026-12-16_05-34-51,715.82,717.52,tu negocio gana de cajon,0
+CAJA_ICA,rpp_2026-12-16_05-34-51,2443.8,2445.54,tu negocio crece asi,0
+CAJA_ICA,rpp_2026-12-16_06-34-51,2809.35,2811.13,tu negocio crece asi,0
+CAJA_ICA,rpp_2026-12-16_06-34-51,2919.77,2921.47,tu negocio gana de cajon,0
+CAJA_ICA,rpp_2026-12-16_09-34-51,2577.62,2578.96,tu negocio crece asi,0
+CAJA_ICA,rpp_2026-12-16_09-34-51,2699.72,2701.4,tu negocio gana de cajon,0
+CAJA_ICA,rpp_2026-12-16_10-34-50,2510.64,2512.38,tu negocio crece asi,0
+CAJA_ICA,rpp_2026-12-16_10-34-50,2623.04,2624.66,tu negocio gana de cajon,0
+CAJA_ICA,rpp_2026-12-16_11-34-50,1074.98,1076.66,tu negocio gana de cajon,0
+CAJA_ICA,rpp_2026-12-16_11-34-50,2757.01,2758.27,tu negocio crece asi,0
+CAJA_ICA,rpp_2026-12-16_11-34-50,2869.41,2871.03,tu negocio gana de cajon,0
+CAJA_ICA,rpp_2026-12-16_12-34-50,847.8,849.46,tu negocio gana de cajon,0
+CAJA_ICA,rpp_2026-12-16_12-34-50,2648.46,2650.12,tu negocio gana de cajon,0
+CAJA_ICA,rpp_2026-12-16_13-34-50,2017.22,2018.82,tu negocio gana de cajon,0
+CAJA_ICA,rpp_2026-12-16_13-34-50,2606.54,2608.22,tu negocio crece asi,0
+CAJA_ICA,rpp_2026-12-16_15-34-50,1932.38,1933.88,tu negocio gana de cajon,0
+CAJA_ICA,rpp_2026-12-16_15-34-50,2458.74,2460.36,tu negocio crece asi,0
+CARITAS,rpp_2026-12-16_04-34-51,52.62,54.22,peru unido en la emergencia,0
+CARITAS,rpp_2026-12-16_04-34-51,805.84,807.74,peru unido en la emergencia,0
+CARITAS,rpp_2026-12-16_05-34-51,94.68,96.62,peru unido en la emergencia,0
+CARITAS,rpp_2026-12-16_06-34-51,63.7,65.36,peru unido en la emergencia,0
+CARITAS,rpp_2026-12-16_09-34-51,214.12,215.74,peru unido en la emergencia,0
+CARITAS,rpp_2026-12-16_10-34-50,1173.9,1175.5,peru unido en la emergencia,0
+CARITAS,rpp_2026-12-16_11-34-50,3031.25,3033.37,peru unido en la emergencia,0
+CARITAS,rpp_2026-12-16_11-34-50,3567.48,3569.1,peru unido en la emergencia,0
+CARITAS,rpp_2026-12-16_12-34-50,2641.82,2643.42,peru unido en la emergencia,0
+CARITAS,rpp_2026-12-16_13-34-50,17.74,19.32,peru unido en la emergencia,0
+CARITAS,rpp_2026-12-16_15-34-50,623.2,624.84,peru unido en la emergencia,0
+CARITAS,rpp_2026-12-16_17-34-50,896.58,898.22,peru unido en la emergencia,0
+CARITAS,rpp_2026-12-16_17-34-50,2671.66,2673.26,peru unido en la emergencia,0
+DEIFUS,rpp_2026-12-16_04-34-51,14.86,16.14,el cuero que va contigo,0
+DEIFUS,rpp_2026-12-16_04-34-51,3324.92,3326.22,el cuero que va contigo,0
+DEIFUS,rpp_2026-12-16_05-34-51,702.04,703.32,el cuero que va contigo,0
+DEIFUS,rpp_2026-12-16_06-34-51,81.96,83.28,el cuero que va contigo,0
+DEIFUS,rpp_2026-12-16_10-34-50,55.16,56.42,el cuero que va contigo,0
+DEIFUS,rpp_2026-12-16_12-34-50,834.68,836.02,el cuero que va contigo,0
+INCA_KOLA,rpp_2026-12-16_04-34-51,1865.24,1867.12,ica cola el sabor que nos une,0
+INCA_KOLA,rpp_2026-12-16_05-34-51,1607.82,1609.74,inca cola el sabor que nos une,0
+INCA_KOLA,rpp_2026-12-16_08-34-51,1643.2,1645.18,inca cola el sabor que nos une,0
+INCA_KOLA,rpp_2026-12-16_09-34-51,1869.04,1870.98,inca cola el sabor que nos une,0
+INCA_KOLA,rpp_2026-12-16_10-34-50,1671.42,1673.38,inca cola el sabor que nos une,0
+INCA_KOLA,rpp_2026-12-16_11-34-50,1807.08,1808.98,inca cola el sabor que nos une,0
+INCA_KOLA,rpp_2026-12-16_13-34-50,1656.22,1658.1,ica cola el sabor que nos une,0
+INCA_KOLA,rpp_2026-12-16_15-34-50,1702.92,1704.84,ica cola el sabor que nos une,0
+INCA_KOLA,rpp_2026-12-16_16-34-50,1567.3,1569.24,inca cola el sabor que nos une,0
+INCA_KOLA,rpp_2026-12-16_17-34-50,1915.0,1916.92,inca cola el sabor que nos une,0
+PLUSPETROL,rpp_2026-12-16_02-35-00,25.6,27.52,impulsa el desarrollo sostenible,0
+PLUSPETROL,rpp_2026-12-16_05-34-51,3291.7,3293.6,impulsa el desarrollo sostenible,0
+PLUSPETROL,rpp_2026-12-16_06-34-51,3565.45,3567.33,impulsa el desarrollo sostenible,0
+PLUSPETROL,rpp_2026-12-16_09-34-51,3420.86,3422.78,impulsa el desarrollo sostenible,0
+PLUSPETROL,rpp_2026-12-16_10-34-50,2592.7,2594.62,impulsa el desarrollo sostenible,0
+PLUSPETROL,rpp_2026-12-16_11-34-50,2839.45,2841.31,impulsa el desarrollo sostenible,0
+PLUSPETROL,rpp_2026-12-16_12-34-50,793.14,795.04,impulsa el desarrollo sostenible,0
+PLUSPETROL,rpp_2026-12-16_15-34-50,493.62,495.54,impulsa el desarrollo sostenible,0
+PLUSPETROL,rpp_2026-12-16_15-34-50,754.48,756.42,impulsa el desarrollo sostenible,0
+PLUSPETROL,rpp_2026-12-16_15-34-50,3490.5,3492.42,impulsa el desarrollo sostenible,0
+RPP_897,rpp_2026-12-16_02-35-00,755.26,757.58,escucho el rpp en los 89 7,0
+RPP_897,rpp_2026-12-16_02-35-00,2895.84,2898.12,escucho rpp en los 89 7,0
+RPP_897,rpp_2026-12-16_02-35-00,3411.96,3414.28,escucho rpp en los 89 7,0
+RPP_897,rpp_2026-12-16_02-35-00,3441.26,3441.26,escucho rpp en los 89 7,0
+RPP_897,rpp_2026-12-16_04-34-51,778.12,780.42,escucho rpp en los 89 7,0
+RPP_897,rpp_2026-12-16_05-34-51,1878.3,1880.58,escucho rpp en los 89 7,0
+RPP_897,rpp_2026-12-16_08-34-51,2831.8,2834.1,escucho rpp en los 89 7,0
+RPP_897,rpp_2026-12-16_08-34-51,2953.76,2956.08,escucho rpp en los 89 7,0
+RPP_897,rpp_2026-12-16_09-34-51,2875.18,2877.48,escucho rpp en los 89 7,0
+RPP_897,rpp_2026-12-16_10-34-50,3579.06,3581.38,escucho rpp en los 89 7,0
+RPP_897,rpp_2026-12-16_16-34-50,2077.66,2079.96,escucho rpp en los 89 7,0
+RPP_ALERTA,rpp_2026-12-16_04-34-51,3361.34,3363.84,siempre alerta con rpp,0
+RPP_ALERTA,rpp_2026-12-16_04-34-51,3387.36,3389.62,siempre alerta con rpp,0
+RPP_ALERTA,rpp_2026-12-16_05-34-51,54.92,57.2,siempre alerta con rpp,0
+RPP_ALERTA,rpp_2026-12-16_06-34-51,720.46,723.34,siempre alerta con rpp,0
+RPP_ALERTA,rpp_2026-12-16_06-34-51,746.88,749.1,siempre alerta con rpp,0
+RPP_ALERTA,rpp_2026-12-16_08-34-51,733.84,736.5,siempre alerta con rpp,0
+RPP_ALERTA,rpp_2026-12-16_08-34-51,760.14,762.24,siempre alerta con rpp,0
+RPP_ALERTA,rpp_2026-12-16_09-34-51,950.2,952.82,siempre alerta con rpp,0
+RPP_ALERTA,rpp_2026-12-16_09-34-51,975.68,978.56,siempre alerta con rpp,0
+RPP_ALERTA,rpp_2026-12-16_10-34-50,1037.3,1040.06,siempre alerta con rpp,0
+RPP_ALERTA,rpp_2026-12-16_10-34-50,1063.54,1065.78,siempre alerta con rpp,0
+RPP_ALERTA,rpp_2026-12-16_11-34-50,932.98,935.66,siempre alerta con rpp,0
+RPP_ALERTA,rpp_2026-12-16_11-34-50,959.24,961.42,siempre alerta con rpp,0
+RPP_ALERTA,rpp_2026-12-16_12-34-50,706.06,708.72,siempre alerta con rpp,0
+RPP_ALERTA,rpp_2026-12-16_12-34-50,732.3,734.46,siempre alerta con rpp,0
+RPP_CONFIANZA,rpp_2026-12-16_02-35-00,2001.82,2004.22,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_02-35-00,2041.12,2042.14,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_02-35-00,2437.22,2439.64,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_04-34-51,197.3,199.7,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_04-34-51,227.38,229.18,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_04-34-51,979.46,981.88,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_04-34-51,1010.24,1012.68,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_04-34-51,1152.32,1153.44,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_04-34-51,1584.21,1586.65,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_04-34-51,1833.63,1835.95,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_04-34-51,2544.2,2546.64,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_04-34-51,3407.56,3410.0,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_05-34-51,473.68,475.1,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_05-34-51,618.5,620.94,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_05-34-51,810.6,813.02,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_05-34-51,832.64,835.28,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_05-34-51,882.54,884.92,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_05-34-51,1254.68,1256.26,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_05-34-51,1594.26,1596.66,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_05-34-51,1863.36,1865.64,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_05-34-51,2269.6,2271.58,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_05-34-51,2432.3,2433.9,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_05-34-51,2644.48,2646.9,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_06-34-51,390.3,392.08,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_06-34-51,529.58,531.64,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_06-34-51,1595.1,1597.58,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_06-34-51,1903.48,1905.68,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_06-34-51,3575.11,3577.57,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_08-34-51,1886.28,1888.58,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_08-34-51,2999.54,3001.94,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_09-34-51,2165.66,2167.94,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_09-34-51,2317.48,2319.9,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_09-34-51,2564.72,2567.14,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_10-34-50,1339.06,1341.5,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_10-34-50,1658.6,1661.04,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_10-34-50,1951.18,1953.44,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_10-34-50,2102.5,2104.9,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_10-34-50,2173.42,2174.8,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_10-34-50,2755.8,2758.22,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_11-34-50,268.9,271.34,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_11-34-50,1216.18,1217.62,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_12-34-50,1084.96,1086.4,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_12-34-50,1590.4,1592.1,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_12-34-50,2761.14,2763.54,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_13-34-50,370.76,373.16,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_13-34-50,1672.04,1674.42,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_13-34-50,1900.64,1902.96,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_13-34-50,2058.58,2061.0,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_13-34-50,2822.9,2825.32,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_15-34-50,96.3,98.72,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_15-34-50,888.84,890.5,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_15-34-50,1897.14,1899.44,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_15-34-50,2181.96,2184.4,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_16-34-50,155.04,157.44,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_16-34-50,251.54,253.94,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_16-34-50,1773.9,1776.28,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_16-34-50,1908.4,1910.8,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_16-34-50,2291.52,2294.0,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_16-34-50,2329.98,2332.14,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_16-34-50,2581.92,2584.22,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_17-34-50,454.36,456.36,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_17-34-50,1066.62,1069.04,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_17-34-50,1115.62,1117.68,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_17-34-50,2106.46,2108.72,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_17-34-50,2119.18,2121.66,credibilidad por todos los medios,0
+RPP_CONFIANZA,rpp_2026-12-16_17-34-50,2881.66,2883.84,credibilidad por todos los medios,0
+RPP_TITULARES,rpp_2026-12-16_04-34-51,3429.2,3432.28,los titulares de rpp,0
+RPP_TITULARES,rpp_2026-12-16_04-34-51,3566.2,3568.7,los titulares de rpp,0
+RPP_TITULARES,rpp_2026-12-16_09-34-51,229.68,232.44,los titulares de rpp,0
+RPP_TITULARES,rpp_2026-12-16_09-34-51,367.46,370.2,los titulares de rpp,0
+RPP_TITULARES,rpp_2026-12-16_09-34-51,3434.08,3436.9,los titulares de rpp,0
+RPP_TITULARES,rpp_2026-12-16_09-34-51,3562.54,3565.1,los titulares de rpp,0
+RPP_TITULARES,rpp_2026-12-16_10-34-50,3585.48,3588.2,los titulares de rpp,0
+RPP_TITULARES,rpp_2026-12-16_11-34-50,3579.36,3582.46,los titulares de rpp,0
+RPP_TITULARES,rpp_2026-12-16_12-34-50,128.24,130.72,los titulares de rpp,0
+RPP_TITULARES,rpp_2026-12-16_13-34-50,32.18,35.16,los titulares de rpp,0
+RPP_TITULARES,rpp_2026-12-16_13-34-50,182.82,185.6,los titulares de rpp,0
+RPP_TITULARES,rpp_2026-12-16_15-34-50,114.78,117.36,los titulares de rpp,0
+RPP_TITULARES,rpp_2026-12-16_15-34-50,3539.38,3542.0,los titulares de rpp,0
+RPP_TITULARES,rpp_2026-12-16_16-34-50,3466.32,3468.96,los titulares de rpp,0
+RPP_TITULARES,rpp_2026-12-16_17-34-50,3536.1,3537.78,los titulares de rpp,0
+SCOTIABANK,rpp_2026-12-16_04-34-51,1857.84,1858.96,tienes mas de lo que crees,0
+SCOTIABANK,rpp_2026-12-16_06-34-51,1622.6,1624.4,tienes mas de lo que crees,0
+SCOTIABANK,rpp_2026-12-16_06-34-51,1921.86,1923.42,tienes mas de lo que crees,0
+SCOTIABANK,rpp_2026-12-16_08-34-51,1655.96,1657.78,tienes mas de lo que crees,0
+SCOTIABANK,rpp_2026-12-16_08-34-51,1932.1,1932.24,tienes mas de lo que crees,0
+SCOTIABANK,rpp_2026-12-16_10-34-50,1685.52,1687.1,tienes mas de lo que crees,0
+SCOTIABANK,rpp_2026-12-16_10-34-50,1969.76,1971.14,tienes mas de lo que crees,0
+SCOTIABANK,rpp_2026-12-16_12-34-50,1618.98,1620.8,tienes mas de lo que crees,0
+SCOTIABANK,rpp_2026-12-16_12-34-50,1920.44,1921.82,tienes mas de lo que crees,0
+SCOTIABANK,rpp_2026-12-16_16-34-50,1581.2,1582.8,tienes mas de lo que crees,0
+SCOTIABANK,rpp_2026-12-16_16-34-50,1792.58,1793.96,tienes mas de lo que crees,0
+UPN,rpp_2026-12-16_09-34-51,2929.96,2931.02,enciende tu potencial,0
+UPN,rpp_2026-12-16_10-34-50,2164.9,2165.98,enciende tu potencial,0
+UPN,rpp_2026-12-16_11-34-50,2792.79,2793.93,enciende tu potencial,0
+UPN,rpp_2026-12-16_11-34-50,3466.38,3467.82,enciende tu potencial,0
+UPN,rpp_2026-12-16_16-34-50,2311.7,2312.88,enciende tu potencial,0
+UPN,rpp_2026-12-16_17-34-50,278.48,279.7,enciende tu potencial,0
+UPN,rpp_2026-12-16_17-34-50,402.54,403.6,enciende tu potencial,0
+UPN,rpp_2026-12-16_17-34-50,1904.84,1905.96,enciende tu potencial,0
+VERISURE,rpp_2026-12-16_06-34-51,911.88,913.04,tu tranquilidad en manos,0
+VERISURE,rpp_2026-12-16_08-34-51,904.36,905.48,tu tranquilidad en manos,0
+VERISURE,rpp_2026-12-16_09-34-51,1059.74,1061.22,tu tranquilidad en manos,0
+VERISURE,rpp_2026-12-16_10-34-50,1219.72,1220.88,tu tranquilidad en manos,0
+VERISURE,rpp_2026-12-16_11-34-50,1760.0,1761.16,tu tranquilidad en manos,0
+VERISURE,rpp_2026-12-16_12-34-50,1007.86,1009.04,tu tranquilidad en manos,0
+VERISURE,rpp_2026-12-16_13-34-50,1047.4,1048.54,tu tranquilidad en manos,0

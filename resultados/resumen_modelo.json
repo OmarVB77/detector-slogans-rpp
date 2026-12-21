@@ -1,0 +1,111 @@
+{
+ "n_opt": 192,
+ "cv": {
+  "n": 192,
+  "capas": 1,
+  "acc_media": 0.9907782354144515,
+  "acc_desv": 0.004446708472971309,
+  "f1_media": 0.9862834826703073,
+  "f1_desv": 0.010072769926751015,
+  "epocas": 33.6
+ },
+ "eval": {
+  "exactitud": 0.99076110866696,
+  "f1_macro": 0.9860698370452841,
+  "kappa": 0.9836142727089229,
+  "mcc": 0.9837482105342565,
+  "auc_macro": 0.999997751045725,
+  "auc_por_clase": {
+   "ASBANC_1820": 1.0,
+   "BCP": 1.0,
+   "CAJA_ICA": 1.0,
+   "CARITAS": 1.0,
+   "INCA_KOLA": 1.0,
+   "OTROS": 0.9999752615029747,
+   "PLUSPETROL": 1.0,
+   "RPP_897": 1.0,
+   "RPP_ALERTA": 1.0,
+   "RPP_CONFIANZA": 1.0,
+   "SCOTIABANK": 1.0
+  }
+ },
+ "smote": {
+  "antes_smote": [
+   82,
+   80,
+   105,
+   50,
+   60,
+   1482,
+   40,
+   40,
+   66,
+   213,
+   55
+  ],
+  "despues_smote": [
+   1482,
+   1482,
+   1482,
+   1482,
+   1482,
+   1482,
+   1482,
+   1482,
+   1482,
+   1482,
+   1482
+  ]
+ },
+ "eda": {
+  "n": 2273,
+  "n_atributos": 116,
+  "n_clases": 11,
+  "nulos": 0,
+  "ratio_desbalance": 37.05
+ },
+ "prep": {
+  "filas_inicio": 2273,
+  "filas_con_nulos": 0,
+  "filas_extremas_eliminadas": 0,
+  "filas_final": 2273,
+  "atributos_final": 60,
+  "codigos": {
+   "ASBANC_1820": 0,
+   "BCP": 1,
+   "CAJA_ICA": 2,
+   "CARITAS": 3,
+   "INCA_KOLA": 4,
+   "OTROS": 5,
+   "PLUSPETROL": 6,
+   "RPP_897": 7,
+   "RPP_ALERTA": 8,
+   "RPP_CONFIANZA": 9,
+   "SCOTIABANK": 10
+  }
+ },
+ "pca": {
+  "var_pc": [
+   0.21111141959234195,
+   0.13781670275909289,
+   0.0843865789193461,
+   0.05144424379330031,
+   0.04748465409100307,
+   0.04002945015648158,
+   0.03501050364732167,
+   0.029541671308594097,
+   0.02550838223528592,
+   0.02261339852452196
+  ],
+  "var_3d": 0.4333147012707809,
+  "silueta_3d": -0.1434633859639658,
+  "silueta_completo": -0.004925215310713185
+ },
+ "tiempos": {
+  "etiquetado": 6.5614917278289795,
+  "dataset": 35.01471757888794,
+  "eda": 9.973219871520996,
+  "busqueda_neuronas": 529.3182773590088,
+  "entrenamiento_final": 9.411543369293213
+ }
+}
