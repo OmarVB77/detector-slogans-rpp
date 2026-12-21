@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detector de slogans en RPP</title>
+<meta name="description" content="Panel de resultados de un detector de slogans publicitarios en la radio RPP Noticias, construido con librosa y una red neuronal MLP. Muestra la línea de tiempo de 13 horas grabadas con cada emisión detectada, una reproducción acelerada del día con contadores de veces y tiempo por slogan, y las métricas de validación del modelo. Estilo de lámina científica, blanco con tintas carmín y azul de Prusia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaee);--mut:light-dark(#5b6170,#9aa1ad);--line:light-dark(#e2e4e9,#262b33);--car:light-dark(#c1121f,#ff5a63);--pru:light-dark(#0b4f8a,#6fb0ee);--soft:light-dark(#f4f6f9,#161a21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Literata,Georgia,serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.05;font-weight:600;margin:0 0 12px;max-width:22ch}
+h2{font-size:24px;line-height:1.15;font-weight:600;margin:0 0 6px}
+p{max-width:70ch;margin:0 0 12px}
+.mut{color:var(--mut);font-size:14px}
+a{color:var(--pru)}
+section{padding:34px 0;border-top:1px solid var(--line)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin:22px 0 8px}
+.kpi b{display:block;font-size:34px;line-height:1.1;font-weight:600}
+.kpi span{font-size:14px;color:var(--mut)}
+.kpi.acc b{color:var(--car)}
+.ctrl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0}
+button{font:600 15px Literata,serif;min-height:44px;padding:0 18px;border-radius:6px;border:1px solid var(--pru);background:var(--pru);color:#fff;cursor:pointer}
+button.sec{background:transparent;color:var(--pru)}
+button:focus-visible{outline:3px solid var(--car);outline-offset:2px}
+#reloj{font-size:28px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--car)}
+.tl{position:relative;margin-top:8px}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);align-items:center;height:30px;border-bottom:1px solid var(--line)}
+.row .lab{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:8px}
+.lane{position:relative;height:100%}
+.tick{position:absolute;top:6px;bottom:6px;width:3px;border-radius:1px;cursor:pointer;opacity:.25}
+.tick.on{opacity:1}
+.gap{position:absolute;top:0;bottom:0;background:repeating-linear-gradient(45deg,transparent 0 4px,var(--line) 4px 6px)}
+.axis{display:grid;grid-template-columns:150px minmax(0,1fr);font-size:13px;color:var(--mut)}
+.axis div{position:relative;height:22px}
+.axis span{position:absolute;transform:translateX(-50%);top:4px}
+#cursor{position:absolute;top:0;bottom:22px;width:2px;background:var(--car);pointer-events:none}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:4px;display:none;z-index:5;max-width:260px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:34px}
+.bars div{display:grid;grid-template-columns:130px minmax(0,1fr) 92px;gap:10px;align-items:center;font-size:14px;margin:7px 0}
+.bars i{display:block;height:16px;border-radius:2px;transition:width .3s}
+.bars em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:var(--mut)}
+.scroll{overflow-x:auto}
+.heat td{text-align:center;font-size:12px;padding:5px 4px}
+svg text{fill:var(--mut);font:12px Literata,serif}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;margin-top:6px}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:0}
+@media(prefers-reduced-motion:reduce){.bars i{transition:none}}
+@media(max-width:600px){.row,.axis{grid-template-columns:96px minmax(0,1fr)}.bars div{grid-template-columns:96px minmax(0,1fr) 80px}table{font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p class="mut">Analítica de Datos · Modelado de datos no estructurados · Streaming de RPP Noticias, 16 de diciembre de 2026</p>
+  <h1>En 13 horas de RPP se detectaron <span id="h-n"></span> emisiones de 10 slogans</h1>
+  <p>Cada bloque de 2 s del audio se describe con 116 atributos (estadísticos, FFT y librosa) y una red neuronal MLP lo asigna a un slogan o a OTROS. En 4 horas que el modelo nunca vio encontró <b id="h-rec"></b> de las emisiones reales, y acertó en <b id="h-pre"></b> de sus detecciones.</p>
+  <div class="kpis">
+    <div class="kpi"><b>13.0 h</b><span>de audio analizado (16 h grabadas)</span></div>
+    <div class="kpi acc"><b id="k-rec"></b><span>recall por emisión, horas de prueba</span></div>
+    <div class="kpi"><b id="k-pre"></b><span>precisión por emisión</span></div>
+    <div class="kpi"><b id="k-fp"></b><span>falsas alarmas por hora</span></div>
+    <div class="kpi"><b id="k-f1"></b><span>F1 macro, validación cruzada por grupos (k = 5)</span></div>
+  </div>
+  <p class="mut">Radio en vivo: <a href="https://mdstrm.com/audio/5fab3416b5f9ef165cfab6e9/icecast.audio">streaming de RPP</a> · Datos y grabaciones: <a href="__DRIVE__">carpeta Audios_RPP en Google Drive</a>. La clasificación en vivo corre en la aplicación local <code>python main.py vivo</code>; esta página reproduce lo detectado en la grabación.</p>
+</header>
+
+<section id="linea">
+  <h2>Línea de tiempo del día: cada marca es una emisión detectada</h2>
+  <p class="mut">Pulse Reproducir para recorrer el día a 1 hora cada 6 s; los contadores se actualizan como en la operación en tiempo real. Las franjas rayadas son horas sin archivo local. Desde las 13:34 son horas de prueba.</p>
+  <div class="ctrl"><button id="play">Reproducir</button><button class="sec" id="fin">Ver día completo</button><span id="reloj">02:35</span></div>
+  <div class="tl" id="tl"></div>
+  <div id="tip"></div>
+</section>
+
+<section id="estad">
+  <div class="two">
+    <div><h2>Veces que se emitió cada slogan</h2><p class="mut">Hasta la hora del cursor.</p><div class="bars" id="b-veces"></div></div>
+    <div><h2>Tiempo al aire de cada slogan</h2><p class="mut">Segundos acumulados de bloques asignados al slogan.</p><div class="bars" id="b-seg"></div></div>
+  </div>
+</section>
+
+<section id="metodo">
+  <div class="two">
+    <div><h2>k = 2 s es el bloque que mejor separa</h2><p class="mut">F1 macro de un bosque aleatorio con validación cruzada agrupada, según la longitud del bloque. Más corto no alcanza a contener el slogan; más largo lo mezcla con lo que sigue.</p><svg id="g-k" height="220" width="100%"></svg></div>
+    <div><h2>Capa oculta: <span id="n-opt"></span> neuronas</h2><p class="mut">F1 macro (media de 5 pliegues) según las neuronas de la capa oculta. Se elige la menor cuyo F1 está a menos de una desviación del mejor.</p><svg id="g-n" height="220" width="100%"></svg></div>
+  </div>
+</section>
+
+<section id="eventos">
+  <h2>Verificación por emisión en las 4 horas de prueba</h2>
+  <p class="mut">Una detección es acierto si se solapa (±1 s) con una emisión etiquetada del mismo slogan. Umbral de probabilidad 0.95.</p>
+  <div class="scroll"><table id="t-ev"><thead><tr><th>Slogan</th><th>Emisiones reales</th><th>Detectadas</th><th>Recall</th><th>Detecciones</th><th>Falsas</th><th>Precisión</th></tr></thead><tbody></tbody></table></div>
+  <h2 style="margin-top:30px">Elección del umbral</h2>
+  <div class="scroll"><table id="t-um"><thead><tr><th>Umbral</th><th>Ventanas mínimas</th><th>Recall</th><th>Precisión</th><th>Falsas / hora</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="pca">
+  <h2>Distancia entre centroides en el espacio PCA 3D</h2>
+  <p class="mut">Las tres primeras componentes explican el <span id="p-var"></span> de la varianza. Celdas más oscuras: centroides cercanos, slogans que se pueden confundir.</p>
+  <div class="scroll"><table class="heat" id="t-pca"></table></div>
+</section>
+</main>
+<script>
+{
+const D = __DATA__;
+const PAL = ["#0b4f8a","#c1121f","#2a9d8f","#e76f51","#6a4c93","#8a5a00","#1d7874","#d1495b","#3d5a80","#7b2cbf"];
+const CL = D.stats.map(s => s[0]);
+const col = c => PAL[CL.indexOf(c)];
+const pct = x => (100 * x).toFixed(1) + " %";
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const $ = i => document.getElementById(i);
+const g = D.evg;
+$("h-n").textContent = D.det.length;
+$("h-rec").textContent = pct(g.recall); $("h-pre").textContent = pct(g.precision);
+$("k-rec").textContent = pct(g.recall); $("k-pre").textContent = pct(g.precision);
+$("k-fp").textContent = g.falsas_por_hora.toFixed(2); $("k-f1").textContent = D.cv.f1_macro.toFixed(3);
+$("n-opt").textContent = D.n_opt; $("p-var").textContent = pct(D.pca.var_3d);
+
+// eje temporal: 02:35 a 18:35 del 16/12
+const T0 = Date.parse("2026-12-16T02:35:00"), T1 = Date.parse("2026-12-16T18:35:00");
+const x = t => (t - T0) / (T1 - T0) * 100;
+const gaps = [["03:34:51","04:34:51"],["07:34:51","08:34:51"],["14:34:50","15:34:50"]].map(([a,b]) => [Date.parse("2026-12-16T"+a), Date.parse("2026-12-16T"+b)]);
+const det = D.det.map(([c,h,d,p,pr]) => ({c, t: Date.parse(h), d, p, pr}));
+$("tl").innerHTML = CL.map(c => `<div class="row"><div class="lab"><span class="sw" style="background:${col(c)}"></span>${esc(c)}</div><div class="lane">${
+  gaps.map(([a,b]) => `<div class="gap" style="left:${x(a)}%;width:${x(b)-x(a)}%"></div>`).join("")}${
+  det.map((e,i) => e.c === c ? `<div class="tick" data-i="${i}" style="left:${x(e.t)}%;background:${col(c)}"></div>` : "").join("")}</div></div>`).join("")
+  + `<div class="axis"><div></div><div>${[3,5,7,9,11,13,15,17].map(h => `<span style="left:${x(Date.parse(`2026-12-16T${String(h).padStart(2,"0")}:00:00`))}%">${h}:00</span>`).join("")}</div></div>`;
+const lane0 = document.querySelector(".lane");
+const cur = document.createElement("div"); cur.id = "cursor"; $("tl").appendChild(cur);
+const ticks = {}; document.querySelectorAll(".tick").forEach(k => ticks[k.dataset.i] = k);
+
+function bars(id, val, fmt) {
+  const m = Math.max(...Object.values(val), 1);
+  $(id).innerHTML = CL.map(c => `<div><span>${esc(c)}</span><i style="width:${val[c] / m * 100}%;background:${col(c)}"></i><em>${fmt(val[c])}</em></div>`).join("");
+}
+function hasta(t) {
+  const v = {}, s = {}; CL.forEach(c => { v[c] = 0; s[c] = 0; });
+  det.forEach((e, i) => { const on = e.t <= t; ticks[i].classList.toggle("on", on); if (on) { v[e.c]++; s[e.c] += e.d; } });
+  bars("b-veces", v, n => n + " veces"); bars("b-seg", s, n => Math.round(n) + " s");
+  const lo = lane0.getBoundingClientRect(), tl = $("tl").getBoundingClientRect();
+  cur.style.left = (lo.left - tl.left + lo.width * Math.min(100, x(t)) / 100) + "px";
+  $("reloj").textContent = new Date(t).toTimeString().slice(0, 5);
+}
+let t = T1, raf = null, last = 0;
+function paso(ts) { if (last) t += (ts - last) / 6000 * 3600e3; last = ts; if (t >= T1) { t = T1; parar(); } hasta(t); if (raf) raf = requestAnimationFrame(paso); }
+function parar() { cancelAnimationFrame(raf); raf = null; last = 0; $("play").textContent = "Reproducir"; }
+$("play").onclick = () => { if (raf) return parar(); if (t >= T1) t = T0; $("play").textContent = "Pausa"; raf = requestAnimationFrame(paso); };
+$("fin").onclick = () => { parar(); t = T1; hasta(t); };
+addEventListener("resize", () => hasta(t));
+hasta(T1);
+
+const tip = $("tip");
+$("tl").addEventListener("pointermove", ev => {
+  const k = ev.target.closest(".tick"); if (!k) { tip.style.display = "none"; return; }
+  const e = det[+k.dataset.i];
+  tip.textContent = `${e.c} · ${new Date(e.t).toTimeString().slice(0, 8)} · ${e.d} s · p = ${e.p}${e.pr ? " · hora de prueba" : ""}`;
+  tip.style.display = "block";
+  tip.style.left = Math.min(ev.clientX + 12, innerWidth - 270) + "px"; tip.style.top = (ev.clientY + 14) + "px";
+});
+$("tl").addEventListener("pointerleave", () => tip.style.display = "none");
+
+function linea(id, pts, xl, mark) {
+  const svg = $(id);
+  const draw = () => {
+    const W = svg.clientWidth, H = 220, L = 44, B = 30, R = 12, Tp = 12;
+    const xs = pts.map(p => p[0]), lx = xl.log;
+    const fx = v => L + ((lx ? Math.log2(v) : v) - (lx ? Math.log2(xs[0]) : xs[0])) / ((lx ? Math.log2(xs.at(-1)) : xs.at(-1)) - (lx ? Math.log2(xs[0]) : xs[0])) * (W - L - R);
+    const y0 = xl.ymin, fy = v => Tp + (1 - (v - y0) / (1 - y0)) * (H - Tp - B);
+    let s = "";
+    for (let v = y0; v <= 1.0001; v += xl.ystep) s += `<line x1="${L}" x2="${W-R}" y1="${fy(v)}" y2="${fy(v)}" stroke="currentColor" opacity=".12"/><text x="${L-6}" y="${fy(v)+4}" text-anchor="end">${v.toFixed(2)}</text>`;
+    s += `<polyline fill="none" stroke="${getComputedStyle(document.documentElement).getPropertyValue('--pru')}" stroke-width="2.5" points="${pts.map(p => fx(p[0]) + "," + fy(Math.max(y0, p[1]))).join(" ")}"/>`;
+    pts.forEach(p => { const on = p[0] === mark; s += `<circle cx="${fx(p[0])}" cy="${fy(Math.max(y0, p[1]))}" r="${on ? 6 : 3.5}" fill="${on ? "#c1121f" : "#0b4f8a"}"><title>${p[0]}: ${p[1].toFixed(3)}</title></circle><text x="${fx(p[0])}" y="${H-10}" text-anchor="middle">${p[0]}</text>`; });
+    svg.innerHTML = s;
+  };
+  const ro = new ResizeObserver(draw); ro.observe(svg);
+}
+linea("g-k", D.k.map(r => [r[0], r[2]]), {ymin: 0.85, ystep: 0.05}, 2);
+linea("g-n", D.neur.map(r => [r[0], r[2]]), {ymin: 0.6, ystep: 0.1, log: true}, D.n_opt);
+
+$("t-ev").tBodies[0].innerHTML = D.ev.map(r => `<tr><td>${esc(r[0])}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3] < 0 ? "–" : r[3].toFixed(2)}</td><td>${r[4]}</td><td>${r[5]}</td><td>${r[6] < 0 ? "–" : r[6].toFixed(2)}</td></tr>`).join("")
+  + `<tr><td><b>Total</b></td><td><b>${g.emisiones}</b></td><td><b>${g.detectadas}</b></td><td><b>${g.recall.toFixed(3)}</b></td><td><b>${g.detecciones}</b></td><td><b>${g.detecciones - g.aciertos}</b></td><td><b>${g.precision.toFixed(3)}</b></td></tr>`;
+$("t-um").tBodies[0].innerHTML = D.umb.map(r => `<tr${r[0] === 0.95 && r[1] === 1 ? ' style="color:var(--car);font-weight:600"' : ""}><td>${r[0]}</td><td>${r[1]}</td><td>${r[2].toFixed(3)}</td><td>${r[3].toFixed(3)}</td><td>${r[4].toFixed(2)}</td></tr>`).join("");
+
+const names = D.cent.map(r => r[0]), mx = Math.max(...D.dist.flat());
+$("t-pca").innerHTML = `<tr><th></th>${names.map(n => `<th style="writing-mode:vertical-rl;transform:rotate(180deg);text-align:left">${esc(n)}</th>`).join("")}</tr>` +
+  D.dist.map((row, i) => `<tr><th style="text-align:left;white-space:nowrap">${esc(names[i])} <span class="mut">(${D.cent[i].slice(1).join(", ")})</span></th>${row.map((v, j) => `<td style="background:color-mix(in srgb, #0b4f8a ${i === j ? 0 : Math.round(85 - v / mx * 85)}%, transparent);color:${i !== j && v / mx < .35 ? "#fff" : "inherit"}">${i === j ? "·" : v.toFixed(1)}</td>`).join("")}</tr>`).join("");
+}
+</script>
+</body>
+</html>
